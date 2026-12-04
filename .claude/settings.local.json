@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"c:/Users/nacho/Desktop/app entrenamiento\" log --oneline -3)",
+      "Bash(npm audit *)",
+      "Bash(node -e ' *)",
+      "Bash(bash 'c:/Users/nacho/.claude/statusline-command.sh')",
+      "Bash(winget install *)",
+      "Bash(where.exe jq *)",
+      "Read(//c/Users/nacho/**)",
+      "Bash(export PATH=\"$PATH:/c/Users/nacho/AppData/Local/Microsoft/WinGet/Packages/jqlang.jq_Microsoft.Winget.Source_8wekyb3d8bbwe\")",
+      "Skill(code-review:code-review)",
+      "PowerShell(gh pr *)"
+    ]
+  }
+}

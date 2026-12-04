@@ -1,0 +1,76 @@
+export const DEFAULT_ROUTINES = [
+  {
+    id: 'default_day1',
+    name: 'Pecho / Hombros',
+    exercises: [
+      { id: 'd1_e1', name: 'Pec Fly',                                    sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d1_e1.jpg') },
+      { id: 'd1_e2', name: 'Press en banco plano',                       sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d1_e2.jpg') },
+      { id: 'd1_e3', name: 'Apertura en banco',                          sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d1_e3.jpg') },
+      { id: 'd1_e4', name: 'Press Arnold',                               sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d1_e4.jpg') },
+      { id: 'd1_e5', name: 'Vuelo lateral con mancuerna',                sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d1_e5.jpg') },
+      { id: 'd1_e6', name: 'Vuelos posteriores con máquina',             sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d1_e6.jpg') },
+    ],
+  },
+  {
+    id: 'default_day2',
+    name: 'Piernas / Glúteos',
+    exercises: [
+      { id: 'd2_e1', name: 'Prensa 45°',                                 sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d2_e1.jpg') },
+      { id: 'd2_e2', name: 'Leg Curl',                                   sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d2_e2.jpg') },
+      { id: 'd2_e3', name: 'Leg Extension',                              sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d2_e3.jpg') },
+      { id: 'd2_e4', name: 'Máquina abductores',                         sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d2_e4.jpg') },
+      { id: 'd2_e5', name: 'Sentadilla',                                 sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d2_e5.jpg') },
+      { id: 'd2_e6', name: 'Peso muerto',                                sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d2_e6.jpg') },
+      { id: 'd2_e7', name: 'Hip Thrust',                                 sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d2_e7.jpg') },
+    ],
+  },
+  {
+    id: 'default_day3',
+    name: 'Espalda / Bíceps / Tríceps',
+    exercises: [
+      { id: 'd3_e1', name: 'Low Row',                                    sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d3_e1.jpg') },
+      { id: 'd3_e2', name: 'Lat con barra pronado',                      sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d3_e2.jpg') },
+      { id: 'd3_e3', name: 'Encogimiento con barra',                     sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d3_e3.jpg') },
+      { id: 'd3_e4', name: 'Curl alternado',                             sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d3_e4.jpg') },
+      { id: 'd3_e5', name: 'Curl Z',                                     sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d3_e5.jpg') },
+      { id: 'd3_e6', name: 'Curl parado con barra',                      sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d3_e6.jpg') },
+      { id: 'd3_e7', name: 'Extensión en polea con barra',               sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d3_e7.jpg') },
+      { id: 'd3_e8', name: 'Concentrado con mancuerna',                  sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d3_e8.jpg') },
+    ],
+  },
+  {
+    id: 'default_day4',
+    name: 'Hombros',
+    exercises: [
+      { id: 'd4_e1', name: 'Jalón al pecho',           sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d3_e2.jpg') },
+      { id: 'd4_e2', name: 'Remo en máquina',          sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d3_e1.jpg') },
+      { id: 'd4_e3', name: 'Pull over en máquina',     sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d4_e3.jpg') },
+      { id: 'd4_e4', name: 'Curl de bíceps',           sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d3_e4.jpg') },
+      { id: 'd4_e5', name: 'Curl Martillo',            sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d4_e5.jpg') },
+    ],
+  },
+  {
+    id: 'default_day5',
+    name: 'Espalda y Pecho',
+    exercises: [
+      { id: 'd5_e1', name: 'Press Plano',                      sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d1_e2.jpg') },
+      { id: 'd5_e2', name: 'Press Inclinado',                  sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d5_e2.jpg') },
+      { id: 'd5_e3', name: 'Aperturas en Máquina',             sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d1_e1.jpg') },
+      { id: 'd5_e4', name: 'Vuelos laterales',                 sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d1_e5.jpg') },
+      { id: 'd5_e5', name: 'Tríceps en polea con soga',        sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d3_e7.jpg') },
+      { id: 'd5_e6', name: 'Tríceps copa con mancuerna',       sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d5_e6.jpg') },
+    ],
+  },
+  {
+    id: 'default_day6',
+    name: 'Piernas',
+    exercises: [
+      { id: 'd6_e1', name: 'Prensa',                           sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d2_e1.jpg') },
+      { id: 'd6_e2', name: 'Sentadilla al banco',              sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d2_e5.jpg') },
+      { id: 'd6_e3', name: 'Extensiones de cuádriceps',        sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d2_e3.jpg') },
+      { id: 'd6_e4', name: 'Peso muerto',                      sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d2_e6.jpg') },
+      { id: 'd6_e5', name: 'Curl femoral sentado',             sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d6_e5.jpg') },
+      { id: 'd6_e6', name: 'Gemelos',                          sets: 4, reps: 10, rest: 60, gif: require('../assets/exercises/d6_e6.jpg') },
+    ],
+  },
+];
